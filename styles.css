@@ -765,7 +765,7 @@ body.accent-nails {
 
 
 /* Keep homepage and About banner photography clear and visible. */
-.conversion-hero::before {
+body .conversion-hero::before {
   background: linear-gradient(
     90deg,
     rgba(30, 31, 27, 0.66) 0%,
