@@ -455,6 +455,14 @@ body.accent-nails {
   box-shadow: 0 6px 18px -8px rgba(58, 55, 51, 0.28);
 }
 
+/* Gallery photos display cleanly without decorative frames. */
+.gallery-grid .photo-frame {
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: none;
+}
+
 /* -----------------------------------------------------------
    15. BOOKING MODAL
    Triggered by "Book Now" buttons on hair.html / nails.html.
