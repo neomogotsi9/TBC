@@ -44,9 +44,9 @@
 }
 </script>
   
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/styles.css?v=20261204-contact">
 </head>
-<body>
+<body class="contact-body">
 
 <!-- =========================================================
      HEADER / NAVIGATION — shared, "Contact" marked active
@@ -77,95 +77,83 @@
 <!-- =========================================================
      PAGE HERO
      ========================================================= -->
-<section class="hero" style="padding-bottom:var(--space-md)">
-  <div class="wrap hero-inner">
-    <span class="eyebrow">Contact</span>
-<h1>Contact Crown &amp; Claw</h1>
-<p class="lede" style="margin-left:auto;margin-right:auto;text-align:center;">
-  Visit our shared beauty space in Florauna, Pretoria, or contact Rue's Beauty Studio or TallLee The Nail Tech directly.
-</p>
-  </div>
-</section>
-
-<!-- =========================================================
-     MAP + CONTACT DETAILS
-     ========================================================= -->
-<section class="section section-alt">
-  <div class="wrap contact-grid">
-
-    <!-- Map -->
-<div class="contact-map" style="border-radius:var(--radius);height:350px;overflow:hidden;">
-  <iframe
-    src="https://www.google.com/maps?q=761+Florauna+Road,+Florauna,+Pretoria,+0182&output=embed"
-    width="100%"
-    height="100%"
-    style="border:0;"
-    loading="lazy"
-    allowfullscreen
-    referrerpolicy="no-referrer-when-downgrade"
-    title="Map to Crown & Claw, 761 Florauna Road, Florauna, Pretoria"
-  ></iframe>
-</div>
-
-    <!-- Contact details -->
-    <div class="contact-details">
-      <h3>Visit us</h3>
-<p>
-  761 Florauna Road, Florauna<br>
-  Pretoria<br>
-  0182
-</p>
-
-      <h3>Hours</h3>
-      <p>Daily, 7:00–18:00</p>
-
-      <h3>Hair</h3>
-      <p>
-        Rue's Beauty Studio<br>
-        <a href="tel:+27678657543">+27 67 865 7543</a>
-      </p>
-
-      <h3>TallLee The Nail Tech</h3>
-      <p>
-        TallLee The Nail Tech<br>
-        <a href="https://wa.me/27659675880">WhatsApp: +27 65 967 5880</a>
-      </p>
-
-      <div style="margin-top:var(--space-md);">
-        <a href="https://wa.me/27659675880" class="btn btn-primary">
-          Chat on WhatsApp
-        </a>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- =========================================================
-     GET IN TOUCH
-     Direct contact is used instead of a non-functional form.
-     ========================================================= -->
-<section class="section">
-  <div class="wrap" style="max-width:720px;margin:0 auto;text-align:center;">
-    <span class="eyebrow">Get in Touch</span>
-
-    <h2>Ready to book or have a question?</h2>
-
-    <p class="lede" style="margin-left:auto;margin-right:auto;">
-      For appointments and enquiries, contact the relevant beauty professional directly. TallLee The Nail Tech can assist with nail, hair and lash enquiries via WhatsApp.
-    </p>
-
-    <div class="hero-actions" style="margin-top:var(--space-md);">
-      <a href="https://wa.me/27659675880" class="btn btn-primary">
-        WhatsApp TallLee
-      </a>
-
-      <a href="tel:+27678657543" class="btn btn-outline">
-        Call Rue's Beauty Studio
-      </a>
+<main class="contact-page">
+<section class="contact-hero">
+  <div class="wrap contact-hero-inner">
+    <span class="eyebrow">Contact &amp; bookings</span>
+    <h1>Choose your specialist and book directly.</h1>
+    <p class="lede">Hair and nail services are provided by two independent professionals at one convenient Florauna studio.</p>
+    <div class="contact-quick-facts" aria-label="Studio information">
+      <span>Open daily 07:00–18:00</span>
+      <span>761 Florauna Road</span>
+      <span>Florauna, Pretoria North</span>
     </div>
   </div>
 </section>
+
+<section class="section contact-booking-section" aria-labelledby="booking-heading">
+  <div class="wrap">
+    <div class="contact-section-heading">
+      <span class="eyebrow">Book directly</span>
+      <h2 id="booking-heading">Who would you like to contact?</h2>
+      <p>Select the specialist for the service you need. Your message goes directly to the person handling your appointment.</p>
+    </div>
+
+    <div class="contact-specialists">
+      <article class="contact-card contact-card-hair">
+        <span class="contact-card-label">Hair appointments</span>
+        <h3>Rue's Beauty Studio</h3>
+        <p>Braids, locs, treatments, sew-ins, relaxing and healthy-hair care.</p>
+        <p class="contact-number"><a href="tel:+27678657543">+27 67 865 7543</a></p>
+        <div class="contact-card-actions">
+          <a class="btn btn-primary" href="https://wa.me/27678657543?text=Hi%20Rue%27s%20Beauty%20Studio%2C%20I%27d%20like%20to%20book%20a%20hair%20appointment.">WhatsApp Rue's</a>
+          <a class="btn btn-outline" href="tel:+27678657543">Call Hair Studio</a>
+        </div>
+      </article>
+
+      <article class="contact-card contact-card-nails">
+        <span class="contact-card-label">Nail appointments</span>
+        <h3>TallLee The Nail Tech</h3>
+        <p>Acrylics, gel, sculpture nails, refills, repairs, removals and detailed nail art.</p>
+        <p class="contact-number"><a href="tel:+27659675880">+27 65 967 5880</a></p>
+        <div class="contact-card-actions">
+          <a class="btn btn-primary" href="https://wa.me/27659675880?text=Hi%20TallLee%20The%20Nail%20Tech%2C%20I%27d%20like%20to%20book%20a%20nail%20appointment.">WhatsApp TallLee</a>
+          <a class="btn btn-outline" href="tel:+27659675880">Call Nail Studio</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt contact-visit" aria-labelledby="visit-heading">
+  <div class="wrap contact-visit-grid">
+    <div class="contact-location-card">
+      <span class="eyebrow">Visit the studio</span>
+      <h2 id="visit-heading">Crown &amp; Claw, Florauna</h2>
+      <address>761 Florauna Road<br>Florauna, Pretoria<br>0182</address>
+      <dl class="contact-hours">
+        <div><dt>Monday–Sunday</dt><dd>07:00–18:00</dd></div>
+        <div><dt>Appointments</dt><dd>Book directly with your specialist</dd></div>
+      </dl>
+      <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=761+Florauna+Road,+Florauna,+Pretoria,+0182" target="_blank" rel="noopener">Open in Google Maps</a>
+    </div>
+
+    <div class="contact-map">
+      <iframe
+        src="https://www.google.com/maps?q=761+Florauna+Road,+Florauna,+Pretoria,+0182&amp;output=embed"
+        width="100%"
+        height="100%"
+        style="border:0;"
+        loading="lazy"
+        allowfullscreen
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Map to Crown and Claw at 761 Florauna Road, Florauna, Pretoria"
+      ></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
 <!-- =========================================================
      FOOTER — shared
      ========================================================= -->
