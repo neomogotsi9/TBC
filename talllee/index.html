@@ -166,6 +166,20 @@
 </script>
   
   <link rel="stylesheet" href="/styles.css">
+
+  <style>
+    .google-reviews { background: var(--color-cream, #f8f3ed); }
+    .reviews-intro { max-width: 680px; }
+    .review-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-md); margin-top: var(--space-lg); }
+    .review-card { display: flex; flex-direction: column; padding: clamp(1.4rem, 3vw, 2rem); background: #fff; border: 1px solid rgba(65, 53, 47, .14); border-radius: var(--radius); box-shadow: 0 12px 28px rgba(65, 53, 47, .07); }
+    .review-stars { color: var(--color-terracotta-deep); letter-spacing: .12em; font-size: 1.05rem; }
+    .review-card blockquote { margin: 1rem 0; line-height: 1.7; font-size: 1rem; flex: 1; }
+    .review-author { margin: 0 0 .9rem; font-weight: 700; }
+    .review-source { width: fit-content; color: var(--color-terracotta-deep); font-weight: 700; text-decoration: underline; text-underline-offset: .2em; }
+    .review-actions { margin-top: var(--space-lg); display: flex; justify-content: center; }
+    @media (max-width: 860px) { .review-grid { grid-template-columns: 1fr; } }
+  </style>
+
 </head>
 <body class="accent-nails">
 
@@ -320,6 +334,47 @@
         <img src="/images/nail-gallery-6.jpg" alt="Pink almond French tip nails by TallLee The Nail Tech" style="width:100%;height:100%;object-fit:cover;">
       </div>
 
+    </div>
+  </div>
+</section>
+
+
+<!-- =========================================================
+     GOOGLE REVIEWS
+     ========================================================= -->
+<section class="section google-reviews" aria-labelledby="google-reviews-title">
+  <div class="wrap">
+    <div class="reviews-intro">
+      <span class="eyebrow" style="color:var(--color-terracotta-deep)">Client reviews</span>
+      <h2 id="google-reviews-title">Loved by our clients</h2>
+      <p>Selected 5-star reviews from clients of TallLee The Nail Tech on Google.</p>
+    </div>
+
+    <div class="review-grid">
+      <article class="review-card">
+        <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <blockquote>“This lady is kind, and very helpful. Did such a fantastic job on my daughter's nails. Highly recommend”</blockquote>
+        <p class="review-author">Jaybee Van der linde</p>
+        <a class="review-source" href="https://maps.app.goo.gl/zTY9cg6dPMAEaEyr8" target="_blank" rel="noopener noreferrer">Read on Google</a>
+      </article>
+
+      <article class="review-card">
+        <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <blockquote>“Lindo has been my nail tech for more than 3 years and I can recommend her for any occasion.”</blockquote>
+        <p class="review-author">myra van eeden</p>
+        <a class="review-source" href="https://maps.app.goo.gl/2S8sY37cpzw9qmrt5" target="_blank" rel="noopener noreferrer">Read on Google</a>
+      </article>
+
+      <article class="review-card">
+        <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <blockquote>“Since my visit, I've been coming back. It's been more than a year now! Love the attention to detail, the patience Lindo has for me and always walking out with a bomb set👌😍”</blockquote>
+        <p class="review-author">Kaylin Johnson</p>
+        <a class="review-source" href="https://maps.app.goo.gl/7YnSjkUArYkXVuWY8" target="_blank" rel="noopener noreferrer">Read on Google</a>
+      </article>
+    </div>
+
+    <div class="review-actions">
+      <a class="btn btn-primary" href="https://maps.app.goo.gl/rGmUAvZo3NiLtPdx8" target="_blank" rel="noopener noreferrer">View TallLee on Google</a>
     </div>
   </div>
 </section>
