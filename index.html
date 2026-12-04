@@ -117,7 +117,7 @@
   .closing-cta h2{color:#fff;margin:0 0 14px}
   .closing-cta p{max-width:650px;margin:0 auto 24px;color:rgba(255,255,255,.82)}
   .closing-actions{justify-content:center}
-  .mobile-booking{display:none}
+  .mobile-booking,.mobile-hero-extras{display:none}
   @media(max-width:900px){
     .conversion-hero-grid,.why-grid{grid-template-columns:1fr}
     .hero-work{min-height:460px}
@@ -126,12 +126,17 @@
   }
   @media(max-width:640px){
     body{padding-bottom:70px}
-    .conversion-hero{padding:48px 0 32px} .conversion-hero::before{background:rgba(30,31,27,.78)}
+    .conversion-hero{padding:48px 0 40px} .conversion-hero::before{background:rgba(30,31,27,.78)}
     .conversion-hero h1{font-size:clamp(2.65rem,14vw,4rem)}
     .conversion-actions .btn{width:100%;text-align:center}
-    .hero-work{min-height:360px;gap:8px}
-    .hero-work figure:nth-child(2){margin-top:38px}
-    .work-card:nth-child(n){grid-column:span 12;min-height:360px}
+    .conversion-hero .trust-strip,.conversion-hero .hero-work{display:none}
+    .mobile-hero-extras{display:block;padding:28px 0 36px;background:#f4f0e9}
+    .mobile-hero-extras .trust-strip{display:grid;gap:12px;margin:0 0 24px;padding:0;border:0;color:var(--color-charcoal);font-size:.95rem}
+    .mobile-hero-extras .trust-strip span{padding:12px 14px;border-radius:10px;background:#fff}
+    .mobile-hero-extras .hero-work{grid-template-columns:1fr;min-height:0;gap:16px}
+    .mobile-hero-extras .hero-work figure,.mobile-hero-extras .hero-work figure:nth-child(2){width:100%;height:auto;aspect-ratio:4/5;margin:0;border-radius:18px}
+    .work-grid{grid-template-columns:1fr;width:100%}
+    .work-card:nth-child(n){grid-column:1;min-height:420px;width:100%}
     .service-choice,.benefits{grid-template-columns:1fr}
     .service-panel{padding:28px}
     .mobile-booking{position:fixed;display:grid;grid-template-columns:1fr 1fr;left:0;right:0;bottom:0;z-index:50;box-shadow:0 -5px 24px rgba(0,0,0,.15)}
@@ -191,6 +196,20 @@
     <div class="hero-work" aria-label="Recent hair and nail work">
       <figure><img src="/images/hair-gallery-8.png" alt="Long ombré braids styled at Rue's Beauty Studio" width="1200" height="1200" fetchpriority="high"></figure>
       <figure><img src="/images/nail-gallery-8.jpg" alt="Long custom acrylic nail design by TallLee The Nail Tech" width="600" height="800" fetchpriority="high"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="mobile-hero-extras" aria-label="Studio highlights and recent work">
+  <div class="wrap">
+    <div class="trust-strip" aria-label="Studio highlights">
+      <span>Open daily 07:00–18:00</span>
+      <span>Verified 5-star client reviews</span>
+      <span>Hair &amp; nails at one address</span>
+    </div>
+    <div class="hero-work" aria-label="Recent hair and nail work">
+      <figure><img src="/images/hair-gallery-8.png" alt="Long ombré braids styled at Rue's Beauty Studio" width="1200" height="1200" loading="lazy"></figure>
+      <figure><img src="/images/nail-gallery-8.jpg" alt="Long custom acrylic nail design by TallLee The Nail Tech" width="600" height="800" loading="lazy"></figure>
     </div>
   </div>
 </section>
