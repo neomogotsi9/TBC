@@ -747,3 +747,18 @@ body.accent-nails {
     padding: var(--space-sm);
   }
 }
+
+
+/* Mobile service galleries: remove all decorative photo framing. */
+@media (max-width: 720px) {
+  .gallery-grid > .photo-frame {
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    background: transparent !important;
+  }
+
+  .gallery-grid > .photo-frame img {
+    border-radius: 0 !important;
+  }
+}
