@@ -762,3 +762,18 @@ body.accent-nails {
     border-radius: 0 !important;
   }
 }
+
+
+/* Keep homepage and About banner photography clear and visible. */
+.conversion-hero::before {
+  background: linear-gradient(
+    90deg,
+    rgba(30, 31, 27, 0.66) 0%,
+    rgba(30, 31, 27, 0.52) 48%,
+    rgba(30, 31, 27, 0.22) 100%
+  );
+}
+
+.about-hero .hero-photo::after {
+  background: rgba(250, 246, 240, 0.46);
+}
