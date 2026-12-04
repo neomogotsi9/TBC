@@ -458,7 +458,7 @@ body.accent-nails {
 /* Gallery photos display cleanly without decorative frames. */
 .gallery-grid .photo-frame {
   border: 0;
-  border-radius: 0;
+  border-radius: 0 !important;
   box-shadow: none;
   background: none;
 }
