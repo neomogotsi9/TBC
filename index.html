@@ -85,6 +85,8 @@
   .hero-work figure{margin:0;overflow:hidden;border-radius:180px 180px 18px 18px;background:#ddd;box-shadow:0 20px 55px rgba(49,44,39,.14)}
   .hero-work figure:nth-child(2){margin-top:70px;border-radius:18px 18px 180px 180px}
   .hero-work img{width:100%;height:100%;object-fit:cover;display:block}
+  .original-banner{margin:0;background:#ddd;overflow:hidden;max-height:500px}
+  .original-banner img{display:block;width:100%;height:clamp(300px,38vw,500px);object-fit:cover;object-position:center}
   .proof-bar{background:#353a31;color:#fff;padding:16px 0}
   .proof-bar .wrap{display:flex;justify-content:center;gap:18px 42px;flex-wrap:wrap;text-align:center;font-size:.94rem}
   .section-heading{max-width:760px;margin-bottom:34px}
@@ -127,6 +129,7 @@
   @media(max-width:640px){
     body{padding-bottom:70px}
     .conversion-hero{padding:48px 0 32px}
+    .original-banner img{height:280px}
     .conversion-hero h1{font-size:clamp(2.65rem,14vw,4rem)}
     .conversion-actions .btn{width:100%;text-align:center}
     .hero-work{min-height:360px;gap:8px}
@@ -202,6 +205,10 @@
     <span>Personalised hair and nail care</span>
   </div>
 </div>
+
+<figure class="original-banner">
+  <img src="/images/hero.jpg" alt="Inside Crown &amp; Claw hair and nail studio in Florauna" width="1600" height="900">
+</figure>
 
 <section class="section" aria-labelledby="recent-work-title">
   <div class="wrap">
